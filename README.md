@@ -4,4 +4,4 @@ Public pages for my apps, served by GitHub Pages.
 
 - `/mtsb/privacy/` is the privacy policy of Magyar Soundboard (`com.delzor.mtsb`). Google Play links to it, so keep the address.
 
-The pages are plain HTML. Update the date on a policy whenever its text changes.
+The pages are plain HTML, published from the `main` branch. Update the date on a policy whenever its text changes.
